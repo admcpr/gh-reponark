@@ -66,11 +66,11 @@ jobs:
           SHIM
           chmod +x "$RUNNER_TEMP/bin/gh"
           echo "$RUNNER_TEMP/bin" >> "$GITHUB_PATH"
-      - uses: charmbracelet/vhs-action@v2
+      - uses: charmbracelet/vhs-action@v3
         with:
           path: demo.tape
           install-fonts: true
-      - uses: charmbracelet/vhs-action@v2
+      - uses: charmbracelet/vhs-action@v3
         with:
           path: screenshots.tape
       - name: Attach to the release
